@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-11T23:58:56.081729+00:00",
-  "total": 125,
+  "last_updated": "2026-12-12T22:48:09.352133+00:00",
+  "total": 120,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
     "ecocriticism": "Ecocriticism / Environmental Humanities",
@@ -186,7 +186,7 @@
       "description": "WikiCFP listing. May 12, 2027 - May 14, 2027",
       "venue": "",
       "deadline": "Glasgow International Fantasy Conversations 2027: Death in the Fantastic",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204828&amp;copyownerid=196361",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204828&amp;copyownerid=201621",
       "topics": [
         "general"
       ],
@@ -722,81 +722,6 @@
       "id": "5641b1121c44"
     },
     {
-      "title": "Springer ICEES 2027",
-      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
-      "venue": "",
-      "deadline": "Springer--2027 The 11th International Conference on Energy and Environmental Science (ICEES 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201233&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "f5284226fb1b"
-    },
-    {
-      "title": "ICEES 2027",
-      "description": "WikiCFP listing. Mar 19, 2027 - Mar 21, 2027",
-      "venue": "",
-      "deadline": "Springer--2027 The 11th International Conference on Energy and Environmental Science (ICEES 2027)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201234&amp;copyownerid=13881",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "38ef0f58b95a"
-    },
-    {
-      "title": "CLOSER 2027",
-      "description": "WikiCFP listing. Apr 17, 2027 - Apr 19, 2027",
-      "venue": "",
-      "deadline": "17th International Conference on Cloud Computing and Services Science",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201741&amp;copyownerid=19780",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "f4930a04f7ba"
-    },
-    {
-      "title": "CAICE 2027",
-      "description": "WikiCFP listing. Jan 15, 2027 - Jan 17, 2027",
-      "venue": "",
-      "deadline": "2027 6th International Conference on Computer, Artificial Intelligence and Control Engineering",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204641&amp;copyownerid=163220",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "a0ecd8b15666"
-    },
-    {
-      "title": "PAKDD 2027",
-      "description": "WikiCFP listing. Jun 29, 2027 - Jul 2, 2027",
-      "venue": "",
-      "deadline": "31st Pacific-Asia Conference on Knowledge Discovery and Data Mining",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203483&amp;copyownerid=37616",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "919ca10da4e2"
-    },
-    {
       "title": "Science & Religion Forum 2026",
       "description": "WikiCFP listing. Sep 1, 2026 - Sep 30, 2026",
       "venue": "",
@@ -902,11 +827,11 @@
       "id": "2f85a9793f4a"
     },
     {
-      "title": "HPC+QC 2027",
-      "description": "WikiCFP listing. Jun 28, 2027 - Jun 30, 2027",
+      "title": "TBIFPSIET 2027",
+      "description": "WikiCFP listing. N/A",
       "venue": "",
-      "deadline": "Call for Contributions at “4th High Performance Computing meets Quantum Computing” (HPC+QC’27)",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191286&amp;copyownerid=196463",
+      "deadline": "Trauma Beyond the Individual: Feminist Perspectives on Structural, Institutional, and Embodied Trauma",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204839&amp;copyownerid=199525",
       "topics": [
         "general"
       ],
@@ -914,7 +839,7 @@
       "source": "WikiCFP",
       "impactTier": "unknown",
       "impactQuartile": null,
-      "id": "da498cad63a7"
+      "id": "d1c716728f43"
     },
     {
       "title": "Call for Papers 2026",
