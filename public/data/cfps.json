@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T22:48:09.352133+00:00",
+  "last_updated": "2026-12-13T22:23:04.699098+00:00",
   "total": 120,
   "topics": {
     "fantastic": "The Fantastic / Gothic / Speculative",
@@ -180,21 +180,6 @@
       "impactTier": "unknown",
       "impactQuartile": null,
       "id": "8062b9e88cf2"
-    },
-    {
-      "title": "GIFCon 2027",
-      "description": "WikiCFP listing. May 12, 2027 - May 14, 2027",
-      "venue": "",
-      "deadline": "Glasgow International Fantasy Conversations 2027: Death in the Fantastic",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204828&amp;copyownerid=201621",
-      "topics": [
-        "general"
-      ],
-      "pubType": "unknown",
-      "source": "WikiCFP",
-      "impactTier": "unknown",
-      "impactQuartile": null,
-      "id": "7b374e043dc9"
     },
     {
       "title": "CFP Literature - Wine 2027",
@@ -527,6 +512,21 @@
       "id": "75d4e448011c"
     },
     {
+      "title": "XAI 2027",
+      "description": "WikiCFP listing. Jul 7, 2027 - Jul 9, 2027",
+      "venue": "",
+      "deadline": "The 5th World Conference on Explainable Artificial Intelligence",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204086&amp;copyownerid=837",
+      "topics": [
+        "general"
+      ],
+      "pubType": "unknown",
+      "source": "WikiCFP",
+      "impactTier": "unknown",
+      "impactQuartile": null,
+      "id": "264b5bc4a7f8"
+    },
+    {
       "title": "World Quantum Festival 2026",
       "description": "WikiCFP listing. Nov 17, 2026 - Nov 18, 2026",
       "venue": "",
@@ -831,7 +831,7 @@
       "description": "WikiCFP listing. N/A",
       "venue": "",
       "deadline": "Trauma Beyond the Individual: Feminist Perspectives on Structural, Institutional, and Embodied Trauma",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204839&amp;copyownerid=199525",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204839&amp;copyownerid=201626",
       "topics": [
         "general"
       ],
@@ -1026,7 +1026,7 @@
       "description": "WikiCFP listing. Jun 1, 2026 - Aug 20, 2026",
       "venue": "",
       "deadline": "Infractions of the Musical Paradigm: Practices, Technologies, and Reconfigurations of the Sonic",
-      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199843&amp;copyownerid=199062",
+      "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=199844&amp;copyownerid=199062",
       "topics": [
         "general"
       ],
